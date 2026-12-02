@@ -21,5 +21,6 @@ function div(a,b){
 
 function print(){
     console.log("Hello")
+    console.log("Added as per owner request")
 }
 
