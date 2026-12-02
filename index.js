@@ -5,3 +5,7 @@ function add(a,b){
 
 console.log(add(1,2));
 console.log(add(3,4));
+console.log("Heyy yoo");
+function mul(a,b){
+    return a * b
+}
