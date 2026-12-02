@@ -10,3 +10,11 @@ function mul(a,b){
     return a * b
 }
 console.log(mul(10,5));
+
+function sub(a,b){  
+    return a - b;
+}
+
+function div(a,b){
+    return a/b;
+}
