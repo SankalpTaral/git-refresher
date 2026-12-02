@@ -9,3 +9,4 @@ console.log("Heyy yoo");
 function mul(a,b){
     return a * b
 }
+console.log(mul(10,5));
