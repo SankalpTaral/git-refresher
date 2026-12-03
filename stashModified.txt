@@ -1,0 +1,8 @@
+
+Heyy bro exprimenting hands on stash 
+this is modified i will add this file to staging area
+i will not commit it 
+learning stash 
+i  had two files okay stashModified.txt and stashUntracked.txt
+in stashModified.txt i added this file to staging area okay
+stashUntracked.txt is untracked lets try just git stash and see 
