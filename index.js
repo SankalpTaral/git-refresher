@@ -18,3 +18,9 @@ function sub(a,b){
 function div(a,b){
     return a/b;
 }
+
+function print(){
+    console.log("Hello")
+    console.log("Added as per owner request")
+}
+
